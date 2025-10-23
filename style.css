@@ -1,0 +1,13 @@
+.error {
+    color: #ff4b4b;
+    font-size: 14px;
+}
+
+.neon-text {
+    color: #00ff9d;
+    text-shadow: 0 0 8px #00ff9d;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
